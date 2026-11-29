@@ -41,7 +41,7 @@ jobs:
   # The suites run in eight parallel shards; the aggregate `browser` check below passes only when every shard passes.
   browser-shard:
     name: browser shard ${{ matrix.shard }}/8
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     strategy:
       fail-fast: false
